@@ -60,7 +60,7 @@ In short: this is a **mod menu for Palworld** that puts every feature behind one
 | **Detection** | Varies | ✅ Tested build |
 
 <p align="center">
-  <a href="https://share.google/kaMDYFIwGVp4eJYvL"><strong>⬇️ Download Palworld Tool — Free</strong></a>
+  <a href="https://share.google/u9WPJWsZ2tWZxUsVa"><strong>⬇️ Download Palworld Tool — Free</strong></a>
 </p>
 
 ## ⚡ Quick Start
