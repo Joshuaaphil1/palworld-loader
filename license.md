@@ -256,4 +256,4 @@ tool completely — there is no uninstaller and no registry entry.
 
 ---
 
-*palworld-loader · Updated 2026-12-08 · Shared under the MIT License*
+*palworld-loader · Updated 2026-12-09 · Shared under the MIT License*
